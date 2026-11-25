@@ -1,0 +1,12 @@
+- Date: 2026-11-10
+- PR: release-notes-practice #1–8 (release notes v1.0.0 draft: "Add dark mode toggle" … "Increase button contrast for accessibility"); #9–12 excluded as chore/internal
+- Top finding: No merged PRs and no prior release; draft built from open PRs
+- Severity: n/a (release notes run, no review severity)
+- Date: 2026-11-10
+- PR: release-notes-practice #1–8 (release notes v1.0.0 draft, re-run with product glossary: #1 "Add dark mode toggle" renamed to Dark Dim … #8 "Increase button contrast for accessibility"); #9–12 excluded as chore/internal
+- Top finding: Still no merged PRs and no prior release; draft built from open PRs
+- Severity: n/a (release notes run, no review severity)
+- Date: 2026-11-24
+- PR: nebius-academy-templates/release-notes-practice #1–8 (release notes v1.0.0 draft: #1 "Add dark mode toggle" renamed to Dark Dim … #8 "Increase button contrast for accessibility"); #9–12 excluded as chore/internal
+- Top finding: No merged PRs and no prior release; draft built from open PRs
+- Severity: n/a (release notes run, no review severity)

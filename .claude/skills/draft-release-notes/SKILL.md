@@ -4,11 +4,25 @@ description: "Draft release notes for the app from merged PRs. Triggered explici
 disable-model-invocation: true
 ---
 
+## Rules
+
+Before drafting the Features section, read `docs/product-glossary.md`.
+
+If a PR title or description matches a term in the `Search term` column, use the corresponding value from the `Release notes name` column in the output instead of the original wording.
+
 ## Steps
 
-1. Fetch all merged PRs from the repository's main branch since the last release using the GitHub MCP server.
+1. Fetch all merged PRs from the `main` branch of `nebius-academy-templates/release-notes-practice` since the last release using the GitHub MCP server (owner: `nebius-academy-templates`, repo: `release-notes-practice`). Do not use the current working directory's git remote. If the repository has no merged PRs, use its open PRs targeting `main` and say so in the draft.
 2. Apply the `pr-label-format` skill to categorize each PR, and group the PRs into Features, Fixes, and Improvements.
 3. Delegate description cleanup to the `ticket-fetcher` subagent. Pass the PR numbers, titles, and descriptions as the task prompt. Receive the cleaned list.
 4. Delegate categorization to the `categorizer` subagent. Pass `ticket-fetcher`'s output as the task prompt. Receive the sorted Markdown.
-5. Draft each entry as a single user-facing sentence. Do not invent details — use only what's in the PR title or description. Present the complete draft to the user with the version number `$ARGUMENTS`. Ask: "Review complete. Approve to publish, or reply with edits."
-6. Only publish to GitHub releases after receiving explicit approval.
+5. Draft each entry as a single user-facing sentence. Do not invent details — use only what's in the PR title or description.
+6. After every completed review, append one line to `review-history.md`.
+
+   Use this format:
+   - Date: <year-month-day>
+   - PR: <PR number and title>
+   - Top finding: <short description>
+   - Severity: <severity>
+7. Present the complete draft to the user with the version number `$ARGUMENTS`. Ask: "Review complete. Approve to publish, or reply with edits."
+8. Only publish to GitHub releases after receiving explicit approval.

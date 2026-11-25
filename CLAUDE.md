@@ -109,5 +109,10 @@ the review.
 - **Secrets:** never repeat a full secret in your output. Mask it, for example `sk-prod-4f8a…`.
 - **Tools:** read only what you need to review the PR (diff, changed files, docs). Use write
   actions only to post the confirmed review comment.
+- **Review history (episodic memory):** after every completed review, append one line to
+  `review_history.md` in this format: `YYYY-MM-DD | PR-[number] | [top finding short description] | [severity]`,
+  for example `2026-05-15 | PR-03 | Hardcoded API token in PaymentService | HIGH`. Use the
+  highest-severity finding; for a clean review write `No issues found | NONE`. Never write a
+  full secret into the log. Append only; do not edit or delete earlier lines.
 - **Uncertainty:** if the diff is missing, truncated, or too large to review reliably, say so and
   ask for it instead of guessing.

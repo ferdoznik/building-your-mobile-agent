@@ -41,7 +41,7 @@ for the ViewModel, and the app's `ApiClient`/HTTP client for `APIClient`/`URLSes
 - `[LOW]` An endpoint is decoded into its own model outside the repository that owns it, instead
   of reusing the repository's canonical model.
 
-### Dependency injection (from ADR-003)
+### Dependency injection (ADR-004)
 
 - `[HIGH]` A ViewModel creates its own repository or `APIClient` (for example
   `let repo = UserRepositoryImpl()` inside the ViewModel). Dependencies are passed in through the

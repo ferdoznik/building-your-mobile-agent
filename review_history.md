@@ -1,9 +1,16 @@
 # Review history
 
 <!--
-TODO: episodic memory log. After every completed review, append one line:
+Episodic memory log. After every completed review, append one line:
   YYYY-MM-DD | PR-[number] | [top finding short description] | [severity]
-Example: 2026-05-15 | PR-03 | Hardcoded API token in PaymentService | HIGH
 -->
 
-[PLACEHOLDER]
+2026-11-10 | PR-01 | No issues found | NONE
+2026-11-10 | PR-02 | ViewModel calls URLSession directly, bypassing repository and APIClient | HIGH
+2026-11-10 | PR-03 | Hardcoded live payments API key in PaymentService | HIGH
+2026-11-10 | PR-04 | ViewModel depends on and calls ApiClient directly (ADR-003) | HIGH
+2026-11-24 | PR-01 | No issues found | NONE
+2026-11-24 | PR-02 | ViewModel calls URLSession directly, bypassing APIClient and repository | HIGH
+2026-11-24 | PR-03 | Hardcoded live payments API key in PaymentService | HIGH
+2026-11-24 | PR-04 | TripViewModel depends on and calls ApiClient directly, bypassing repository (ADR-003) | HIGH
+2026-11-24 | PR-05 | Hardcoded live client secret in CheckoutViewModel | HIGH
